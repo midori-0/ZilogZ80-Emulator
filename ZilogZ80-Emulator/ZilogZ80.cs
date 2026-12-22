@@ -13,10 +13,10 @@ struct Z80Registers
     
     byte Flag; // TODO: Flags needs custom struct
 
-    byte Interrupt;
-    byte Refresh;
-    short Index0;
-    short Index1;
+    byte I;
+    byte R;
+    short IX;
+    short IY;
     
     short SP;
     short PC;
