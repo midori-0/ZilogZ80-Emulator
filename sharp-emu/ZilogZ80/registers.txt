@@ -1,0 +1,7 @@
+Registers:
+    Byte:
+        A, B, C, D, E, H, L,
+        F, I, R
+    Short:
+        IX, IY,
+        SP, PC

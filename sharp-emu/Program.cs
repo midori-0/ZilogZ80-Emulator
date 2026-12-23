@@ -1,0 +1,1 @@
+﻿Console.WriteLine(0b00000011 << 6);

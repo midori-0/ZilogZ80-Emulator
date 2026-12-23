@@ -1,6 +1,6 @@
 namespace ZilogZ80_Emulator;
 
-public struct Z80Ram
+public struct Ram
 {
     // maximum size 64kb
     private byte[] ram;

@@ -1,0 +1,13 @@
+INSTRUCTIONS
+    Regular:
+        NOP, LD, INC, DEC, RLCA, ADD, EX, RRCA, DJNZ, RLA, JR, RRA,
+        DAA, CPL, SCF, CCF, HALT, ADC, SUB, SBC, AND, XOR, OR, CP,
+        RET, POP, JP, CALL, PUSH, RST, CBPre, OUT, EXX, IN, IXOvrd,
+        EDPre, DI, EI, IYOvrd,
+
+    ED Prefixed:
+        NEG, RETN, IM, RETI, RRD, RLD, LDI, LDIR, LDD, LDDR, CPI,
+        CPIR, CPD, CPDR, INI, INIR, IND, INDR, OUTI, OTIR, OUTD, OTDR,
+
+    CB Prefixed:
+        RLC, RRC, RL, RR, SLA, SRA, SRL, BIT, RES, SET

@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZilogZ80-Emulator", "ZilogZ80-Emulator\ZilogZ80-Emulator.csproj", "{FB8A9D5E-6853-4C5E-9886-FB6AA3257691}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sharp-emu", "sharp-emu\sharp-emu.csproj", "{FB8A9D5E-6853-4C5E-9886-FB6AA3257691}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
