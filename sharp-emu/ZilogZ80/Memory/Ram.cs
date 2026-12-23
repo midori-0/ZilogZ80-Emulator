@@ -1,4 +1,4 @@
-namespace ZilogZ80_Emulator;
+namespace sharp_emu.ZilogZ80.Memory;
 
 public struct Ram
 {

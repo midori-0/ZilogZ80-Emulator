@@ -1,8 +1,11 @@
-using sharp_emu;
+using sharp_emu.ZilogZ80.Memory;
+using sharp_emu.ZilogZ80.Util;
+
+namespace sharp_emu.ZilogZ80;
 
 public class ControlUnit
 {
-    private Memory _mem;
+    private MemorySet _mem;
     
     // 0 0 0 0 0 0 0 0
     void NOP() {}

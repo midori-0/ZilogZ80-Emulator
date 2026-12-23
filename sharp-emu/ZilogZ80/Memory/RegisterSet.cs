@@ -1,5 +1,4 @@
-namespace sharp_emu;
-
+namespace sharp_emu.ZilogZ80.Memory;
 
 public enum RegisterKind
 {

@@ -1,5 +1,7 @@
-using sharp_emu;
-using ZilogZ80_Emulator;
+using sharp_emu.Core;
+using sharp_emu.ZilogZ80.Memory;
+
+namespace sharp_emu.ZilogZ80.Util;
 
 public static class OpcodeUtil
 {

@@ -1,9 +1,11 @@
-using sharp_emu;
-using ZilogZ80_Emulator;
+using sharp_emu.Core;
+using sharp_emu.ZilogZ80.Memory;
+
+namespace sharp_emu.ZilogZ80;
 
 public class ZilogZ80 : IEmulationDevice
 {
-    private Memory _mem;
+    private MemorySet _mem;
     private ControlUnit _cu;
 
     public void Step()
