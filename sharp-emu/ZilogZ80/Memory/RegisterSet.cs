@@ -41,4 +41,9 @@ public struct RegisterSet
                     ((short)GetRegisterValue(highRegister)) << 8)
                     | ((short)GetRegisterValue(lowRegister)));
     }
+
+    public void CopyRegisterValueFromTo(RegisterKind regToCopy, RegisterKind regToSet)
+    {
+        SetRegisterValue(regToSet, GetRegisterValue(regToCopy));
+    }
 }
